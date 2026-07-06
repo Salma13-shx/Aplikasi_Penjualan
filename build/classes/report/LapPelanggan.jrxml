@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="LapPelanggan" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="13cea7f4-d601-425d-a793-44e7ad694a40">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="pelanggan"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT * FROM pelanggan]]>
+	</queryString>
+	<field name="id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="id"/>
+		<property name="com.jaspersoft.studio.field.label" value="id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelanggan"/>
+	</field>
+	<field name="nmplg" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nmplg"/>
+		<property name="com.jaspersoft.studio.field.label" value="nmplg"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelanggan"/>
+	</field>
+	<field name="jenis" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="jenis"/>
+		<property name="com.jaspersoft.studio.field.label" value="jenis"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelanggan"/>
+	</field>
+	<field name="telepon" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="telepon"/>
+		<property name="com.jaspersoft.studio.field.label" value="telepon"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelanggan"/>
+	</field>
+	<field name="alamat" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="alamat"/>
+		<property name="com.jaspersoft.studio.field.label" value="alamat"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelanggan"/>
+	</field>
+	<group name="id">
+		<groupExpression><![CDATA[$F{id}]]></groupExpression>
+	</group>
+	<group name="nmplg">
+		<groupExpression><![CDATA[$F{nmplg}]]></groupExpression>
+	</group>
+	<group name="jenis">
+		<groupExpression><![CDATA[$F{jenis}]]></groupExpression>
+	</group>
+	<group name="telepon">
+		<groupExpression><![CDATA[$F{telepon}]]></groupExpression>
+	</group>
+	<group name="alamat">
+		<groupExpression><![CDATA[$F{alamat}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="24" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="74" splitType="Stretch">
+			<staticText>
+				<reportElement x="132" y="20" width="290" height="30" uuid="b6e3f80e-c9e8-4f87-83bf-ec60d2e859be"/>
+				<textElement textAlignment="Center">
+					<font size="22"/>
+				</textElement>
+				<text><![CDATA[Laporan Data Pelanggan]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="74" splitType="Stretch">
+			<rectangle>
+				<reportElement x="207" y="12" width="91" height="41" uuid="b41d70ce-35f3-46bf-9f92-4864aa13b984"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="320" y="12" width="91" height="41" uuid="6b8967f5-b748-41e2-ae75-4051381b2384"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="100" y="12" width="100" height="41" uuid="a5daffc3-b287-4ad8-9492-6b53b346151f"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="422" y="12" width="122" height="41" uuid="6483bf14-896e-4da1-9a94-33d27950c74a"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="12" width="91" height="41" uuid="00a29db0-d087-4982-9bad-ff57683b8e67"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="15" width="90" height="30" uuid="613c4565-2816-48f9-99ee-55f8138d324e"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14"/>
+				</textElement>
+				<text><![CDATA[ID Pelanggan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="100" y="15" width="100" height="30" uuid="4fac84bb-c9c4-4fbd-98b1-900401becc27"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<text><![CDATA[Nama Pelanggan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="207" y="17" width="90" height="30" uuid="2fcc141b-43cc-4349-94eb-04d312a72c69"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<text><![CDATA[Jenis Kelamin]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="321" y="20" width="90" height="30" uuid="370bac1c-bf8e-490b-b9e4-732fadd12384"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14"/>
+				</textElement>
+				<text><![CDATA[Telepon]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="422" y="15" width="123" height="30" uuid="71901f91-1247-4d52-9af3-8a9f15d0cb6d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14"/>
+				</textElement>
+				<text><![CDATA[Alamat Pelanggan]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<rectangle>
+				<reportElement x="423" y="1" width="122" height="41" uuid="0c2a16af-5922-47a3-922d-34bd0e5b70e8"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="100" y="0" width="100" height="41" uuid="781bad4e-0aa0-418a-a345-f534bb7473c2"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="0" width="91" height="41" uuid="33a20f6d-e911-4130-9b50-6dbe417d95f3"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="207" y="0" width="91" height="41" uuid="1e2dfd1a-582a-4148-a40f-814456ef8ab6"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="319" y="2" width="91" height="41" uuid="a703897a-fd5b-4108-b35e-43dfe84794d5"/>
+			</rectangle>
+			<textField>
+				<reportElement x="0" y="10" width="90" height="30" uuid="d1222329-7ec3-461e-8b85-ea896ac298c8">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a8010021-f478-4918-a38b-2c400af2cfd3"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="100" y="10" width="100" height="30" uuid="ab71249c-33ed-4bad-9190-1bc9f8d60c01">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="54dfdb19-9048-47bf-a9df-d6e8904b9337"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{nmplg}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="207" y="7" width="90" height="30" uuid="4de5d926-9d38-4770-9ef7-784244f4bd4a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="60c96dfc-7d2d-42f1-98d9-6a72066b9453"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{jenis}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="320" y="10" width="90" height="30" uuid="a5d5ee5e-2e67-4f11-b0cc-499d94aeaf21"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{telepon}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="430" y="6" width="100" height="30" uuid="c74c7b42-32b0-49e3-86bc-4d74a9ea261d">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="36880778-c4ec-477a-a6eb-82025981783b"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{alamat}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

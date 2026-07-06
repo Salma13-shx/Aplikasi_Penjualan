@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"koneksi"},{"l":"newpackage"},{"l":"tampilan"}];updateSearchResults();
